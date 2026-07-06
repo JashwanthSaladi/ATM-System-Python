@@ -1,2 +1,11 @@
 # ATM-System-Python
-A simple python ATM system that allows users to securely login, check their account balance, deposit money and withdraw money.
+## Description
+A simple atm management system devloped using python.
+## Features
+--> To secure the PIN login
+--> Checking available balance
+--> Deposit the money
+--> Withdrawing the money
+--> Exit
+## Language used
+--> Python
